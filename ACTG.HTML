@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <title>GL Split & Format Tool</title>
+
   <style>
+
     body {
       font-family: 'Segoe UI', sans-serif;
       background-color: #f4f7fa;
@@ -51,11 +53,22 @@
       border-radius: 8px;
       cursor: pointer;
       box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-      transition: background-color 0.2s ease;
+      transition: all 0.2s ease;
     }
 
     .menu button:hover {
       background-color: #005fa3;
+      transform: translateY(-2px);
+    }
+
+    /* SPECIAL TOOL BUTTONS */
+
+    .tool-button {
+      background-color: #5b3cc4 !important;
+    }
+
+    .tool-button:hover {
+      background-color: #43279e !important;
     }
 
     .section {
@@ -75,7 +88,8 @@
       margin: 10px 0 5px;
     }
 
-    input[type="number"], input[type="text"] {
+    input[type="number"],
+    input[type="text"] {
       padding: 5px;
       width: 160px;
     }
@@ -90,13 +104,18 @@
       cursor: pointer;
     }
 
+    button.calc:hover {
+      background-color: #005fa3;
+    }
+
     table {
       width: 100%;
       border-collapse: collapse;
       margin-top: 15px;
     }
 
-    th, td {
+    th,
+    td {
       padding: 6px 10px;
       border: 1px solid #ccc;
       text-align: left;
@@ -105,32 +124,81 @@
     th {
       background-color: #eef3f7;
     }
+
   </style>
 </head>
+
 <body>
 
   <div id="intro" class="intro">
+
     <img src="Brightwild_Workable_1200x1200.png" alt="Brightwild Logo">
-    <div class="quote">Dominate the day Accounting Team</div>
+
+    <div class="quote">
+      Dominate the day Accounting Team
+    </div>
+
     <div class="menu" id="menuBar">
-      <button onclick="window.open('https://brightwilders.github.io/Wex/Wex.html', '_self')">Wex</button>
-      <button onclick="loadDialpad()">Dialpad</button>
-      <button onclick="showSection('bkw', this)">BKW Utility</button>
-      <button onclick="window.open('https://brightwilders.github.io/Monthly-Utilities---CW/Monthly-Utilities-CW.html', '_blank')">Monthly Utilities</button>
-      <button onclick="window.open('https://brightwilders.github.io/ACTG-GL-Reference-Tool/ACTG-GL.HTML', '_blank')">
+
+      <button onclick="window.open('https://brightwilders.github.io/Wex/Wex.html', '_self')">
+        Wex
+      </button>
+
+      <button onclick="loadDialpad()">
+        Dialpad
+      </button>
+
+      <button onclick="showSection('bkw', this)">
+        BKW Utility
+      </button>
+
+      <button onclick="window.open('https://brightwilders.github.io/Monthly-Utilities---CW/Monthly-Utilities-CW.html', '_blank')">
+        Monthly Utilities
+      </button>
+
+      <!-- SPECIAL TOOL GROUP -->
+
+      <button class="tool-button"
+        onclick="window.open('https://brightwilders.github.io/ACTG-GL-Reference-Tool/ACTG-GL.HTML', '_blank')">
         GL Reference Tool
       </button>
+
+      <button class="tool-button"
+        onclick="window.open('https://brightwilders.github.io/Simple-Purchase-Tool/Simple%20Purchase%20Tool.html', '_blank')">
+        Simple Purchase Tool
+      </button>
+
+      <button class="tool-button"
+        onclick="window.open('https://brightwilders.github.io/Purchase-Coding-Guide/Purchase-Coding-Guide.html', '_blank')">
+        WIP - Coding Guide
+      </button>
+
     </div>
   </div>
 
+  <!-- DIALPAD SECTION -->
+
   <div id="dialpad-embed" class="section">
-    <iframe src="https://brightwilders.github.io/DIALPAD/DialPad.html" style="width:100%; height:800px; border:none;"></iframe>
+
+    <iframe
+      src="https://brightwilders.github.io/DIALPAD/DialPad.html"
+      style="width:100%; height:800px; border:none;">
+    </iframe>
+
   </div>
 
+  <!-- BKW SECTION -->
+
   <div id="bkw" class="section">
-    <button class="calc" onclick="returnHome()" style="margin-bottom: 20px;">Return to Home</button>
+
+    <button class="calc" onclick="returnHome()" style="margin-bottom:20px;">
+      Return to Home
+    </button>
+
     <h2>BKW Utility Allocation</h2>
+
     <table>
+
       <thead>
         <tr>
           <th>Invoice Item</th>
@@ -140,60 +208,193 @@
           <th>Class</th>
         </tr>
       </thead>
+
       <tbody>
-        <tr><td>Electric</td><td>7901</td><td><input type="number" id="elec" value="2750"></td><td>Laundry</td><td>BLDG 7</td></tr>
-        <tr><td>Propane</td><td>7905</td><td><input type="number" id="propane" value="5500"></td><td>Laundry</td><td>BLDG 7</td></tr>
-        <tr><td>Waste Removal</td><td>7906</td><td><input type="number" id="waste" value="1682"></td><td>Laundry</td><td>BLDG 7</td></tr>
-        <tr><td>Water</td><td>7902</td><td><input type="number" id="water" value="4500"></td><td>Laundry</td><td>BLDG 7</td></tr>
-        <tr><td>Sewer</td><td>7902</td><td><input type="number" id="sewer" value="6000"></td><td>Laundry</td><td>BLDG 7</td></tr>
-        <tr><td>Rent</td><td>7400</td><td><input type="number" id="rent" value="7568"></td><td>Housekeeping - 310</td><td>BLDG 7</td></tr>
+
+        <tr>
+          <td>Electric</td>
+          <td>7901</td>
+          <td><input type="number" id="elec" value="2750"></td>
+          <td>Laundry</td>
+          <td>BLDG 7</td>
+        </tr>
+
+        <tr>
+          <td>Propane</td>
+          <td>7905</td>
+          <td><input type="number" id="propane" value="5500"></td>
+          <td>Laundry</td>
+          <td>BLDG 7</td>
+        </tr>
+
+        <tr>
+          <td>Waste Removal</td>
+          <td>7906</td>
+          <td><input type="number" id="waste" value="1682"></td>
+          <td>Laundry</td>
+          <td>BLDG 7</td>
+        </tr>
+
+        <tr>
+          <td>Water</td>
+          <td>7902</td>
+          <td><input type="number" id="water" value="4500"></td>
+          <td>Laundry</td>
+          <td>BLDG 7</td>
+        </tr>
+
+        <tr>
+          <td>Sewer</td>
+          <td>7902</td>
+          <td><input type="number" id="sewer" value="6000"></td>
+          <td>Laundry</td>
+          <td>BLDG 7</td>
+        </tr>
+
+        <tr>
+          <td>Rent</td>
+          <td>7400</td>
+          <td><input type="number" id="rent" value="7568"></td>
+          <td>Housekeeping - 310</td>
+          <td>BLDG 7</td>
+        </tr>
+
       </tbody>
+
     </table>
-    <button class="calc" onclick="calculateBKW()">Calculate Utility Allocation</button>
+
+    <button class="calc" onclick="calculateBKW()">
+      Calculate Utility Allocation
+    </button>
+
     <div id="bkw-result"></div>
+
   </div>
 
   <script>
+
     function showSection(id, btn) {
+
       document.getElementById('intro').style.display = 'none';
-      document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
+
+      document.querySelectorAll('.section').forEach(sec => {
+        sec.style.display = 'none';
+      });
+
       document.getElementById(id).style.display = 'block';
-      document.querySelectorAll('.menu button').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
+
+      document.querySelectorAll('.menu button').forEach(b => {
+        b.classList.remove('active');
+      });
+
+      if (btn) {
+        btn.classList.add('active');
+      }
+
     }
 
     function returnHome() {
-      document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
-      document.getElementById('intro').style.display = 'flex';
-    }
 
-    function formatNumber(num) {
-      return num.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      document.querySelectorAll('.section').forEach(sec => {
+        sec.style.display = 'none';
+      });
+
+      document.getElementById('intro').style.display = 'flex';
+
     }
 
     function loadDialpad() {
+
       document.getElementById('intro').style.display = 'none';
-      document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
+
+      document.querySelectorAll('.section').forEach(sec => {
+        sec.style.display = 'none';
+      });
+
       document.getElementById('dialpad-embed').style.display = 'block';
+
+    }
+
+    function formatNumber(num) {
+
+      return num.toLocaleString(undefined, {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+
     }
 
     function calculateBKW() {
+
       const items = [
-        { label: "Electric", gl: "7901", amount: parseFloat(document.getElementById("elec").value) || 0, dept: "Laundry", class: "BLDG 7" },
-        { label: "Propane", gl: "7905", amount: parseFloat(document.getElementById("propane").value) || 0, dept: "Laundry", class: "BLDG 7" },
-        { label: "Waste Removal", gl: "7906", amount: parseFloat(document.getElementById("waste").value) || 0, dept: "Laundry", class: "BLDG 7" },
-        { label: "Water", gl: "7902", amount: parseFloat(document.getElementById("water").value) || 0, dept: "Laundry", class: "BLDG 7" },
-        { label: "Sewer", gl: "7902", amount: parseFloat(document.getElementById("sewer").value) || 0, dept: "Laundry", class: "BLDG 7" },
-        { label: "Rent", gl: "7400", amount: parseFloat(document.getElementById("rent").value) || 0, dept: "Housekeeping - 310", class: "BLDG 7" }
+
+        {
+          label: "Electric",
+          gl: "7901",
+          amount: parseFloat(document.getElementById("elec").value) || 0,
+          dept: "Laundry",
+          class: "BLDG 7"
+        },
+
+        {
+          label: "Propane",
+          gl: "7905",
+          amount: parseFloat(document.getElementById("propane").value) || 0,
+          dept: "Laundry",
+          class: "BLDG 7"
+        },
+
+        {
+          label: "Waste Removal",
+          gl: "7906",
+          amount: parseFloat(document.getElementById("waste").value) || 0,
+          dept: "Laundry",
+          class: "BLDG 7"
+        },
+
+        {
+          label: "Water",
+          gl: "7902",
+          amount: parseFloat(document.getElementById("water").value) || 0,
+          dept: "Laundry",
+          class: "BLDG 7"
+        },
+
+        {
+          label: "Sewer",
+          gl: "7902",
+          amount: parseFloat(document.getElementById("sewer").value) || 0,
+          dept: "Laundry",
+          class: "BLDG 7"
+        },
+
+        {
+          label: "Rent",
+          gl: "7400",
+          amount: parseFloat(document.getElementById("rent").value) || 0,
+          dept: "Housekeeping - 310",
+          class: "BLDG 7"
+        }
+
       ];
 
       let fullTable = `
         <h3>Detailed Allocation</h3>
+
         <table>
+
           <thead>
-            <tr><th>Invoice Item</th><th>GL</th><th>Amount</th><th>Department</th><th>Class</th></tr>
+            <tr>
+              <th>Invoice Item</th>
+              <th>GL</th>
+              <th>Amount</th>
+              <th>Department</th>
+              <th>Class</th>
+            </tr>
           </thead>
+
           <tbody>
+
             ${items.map(i => `
               <tr>
                 <td>${i.label}</td>
@@ -201,19 +402,26 @@
                 <td>$${formatNumber(i.amount)}</td>
                 <td>${i.dept}</td>
                 <td>${i.class}</td>
-              </tr>`).join('')}
+              </tr>
+            `).join('')}
+
           </tbody>
-        </table>`;
+
+        </table>
+      `;
 
       const glSummary = {};
       let grandTotal = 0;
 
       items.forEach(i => {
+
         if (!glSummary[i.gl]) {
           glSummary[i.gl] = 0;
         }
+
         glSummary[i.gl] += i.amount;
         grandTotal += i.amount;
+
       });
 
       const sortedGLs = Object.keys(glSummary)
@@ -222,24 +430,47 @@
         .concat(glSummary["7400"] !== undefined ? ["7400"] : []);
 
       let summaryTable = `
-        <h3 style="margin-top:30px;">Summary by GL Account</h3>
+        <h3 style="margin-top:30px;">
+          Summary by GL Account
+        </h3>
+
         <table>
-          <thead><tr><th>GL</th><th>Total Amount</th></tr></thead>
+
+          <thead>
+            <tr>
+              <th>GL</th>
+              <th>Total Amount</th>
+            </tr>
+          </thead>
+
           <tbody>
+
             ${sortedGLs.map(gl => `
-              <tr ${gl === "7400" ? 'style="font-weight:bold;background:#eef3f7;"' : ''}>
+              <tr ${gl === "7400"
+                ? 'style="font-weight:bold;background:#eef3f7;"'
+                : ''}>
+
                 <td>${gl}</td>
                 <td>$${formatNumber(glSummary[gl])}</td>
-              </tr>`).join('')}
+
+              </tr>
+            `).join('')}
+
             <tr style="font-weight:bold;background:#dfe6ec;">
               <td>TOTAL</td>
               <td>$${formatNumber(grandTotal)}</td>
             </tr>
-          </tbody>
-        </table>`;
 
-      document.getElementById("bkw-result").innerHTML = fullTable + summaryTable;
+          </tbody>
+
+        </table>
+      `;
+
+      document.getElementById("bkw-result").innerHTML =
+        fullTable + summaryTable;
+
     }
+
   </script>
 
 </body>
