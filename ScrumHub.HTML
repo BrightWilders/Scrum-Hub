@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scrum Hub</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f4f7fa, #e9eef5);
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .title {
+      font-size: 40px;
+      font-weight: 900;
+      color: #0d3b66;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.12);
+    }
+
+    .intro img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    #current-date {
+      font-size: 20px;
+      font-weight: 600;
+      color: #7B2CBF;
+      font-style: italic;
+      letter-spacing: 0.5px;
+      background: rgba(123,44,191,0.08);
+      padding: 10px 24px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(300px, 380px));
+      gap: 24px;
+      justify-content: center;
+      align-items: start;
+      margin-top: 18px;
+    }
+
+    .section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 5px 16px rgba(0,0,0,0.10);
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #d9e2ec;
+    }
+
+    .daily-title {
+      color: #5b3cc4;
+    }
+
+    .resources-title {
+      color: #0d3b66;
+    }
+
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .menu a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 14px 22px;
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 600;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .menu a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.20);
+    }
+
+    .menu i {
+      width: 22px;
+      font-size: 18px;
+    }
+
+    .daily-button {
+      background-color: #5b3cc4;
+    }
+
+    .daily-button:hover {
+      background-color: #43279e;
+    }
+
+    .resources-button {
+      background-color: #0d3b66;
+    }
+
+    .resources-button:hover {
+      background-color: #145da0;
+    }
+
+    @media (max-width: 800px) {
+      .hub-grid {
+        grid-template-columns: 1fr;
+      }
+
+      #current-date {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="intro">
+
+    <div class="title">
+      Scrum Hub
+    </div>
+
+    <img src="Brightwild_Workable_1200x1200.png" alt="Brightwild Logo">
+
+    <div id="current-date"></div>
+
+    <div class="hub-grid">
+
+      <div class="section">
+        <div class="section-title daily-title">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          Daily Tools
+        </div>
+
+        <div class="menu">
+
+          <a href="https://brightwilders.github.io/Wex/Wex.html" target="_blank" class="daily-button">
+            <i class="fa-solid fa-gas-pump"></i>
+            Wex
+          </a>
+
+          <a href="https://brightwilders.github.io/DIALPAD/DialPad.html" target="_blank" class="daily-button">
+            <i class="fa-solid fa-phone"></i>
+            Dialpad
+          </a>
+
+          <a href="https://brightwilders.github.io/BKW-Utility/" target="_blank" class="daily-button">
+            <i class="fa-solid fa-bolt"></i>
+            BKW Utility
+          </a>
+
+          <a href="https://brightwilders.github.io/Monthly-Utilities---CW/Monthly-Utilities-CW.html" target="_blank" class="daily-button">
+            <i class="fa-solid fa-file-invoice"></i>
+            Monthly Utilities
+          </a>
+
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-title resources-title">
+          <i class="fa-solid fa-calculator"></i>
+          Accounting Resources
+        </div>
+
+        <div class="menu">
+
+          <a href="https://brightwilders.github.io/ACTG-GL-Reference-Tool/ACTG-GL.HTML" target="_blank" class="resources-button">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+            Expense Coding Tool
+          </a>
+
+          <a href="https://brightwilders.github.io/Simple-Purchase-Tool/Simple%20Purchase%20Tool.html" target="_blank" class="resources-button">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Simple Purchase Tool
+          </a>
+
+          <a href="https://brightwilders.github.io/Purchase-Coding-Guide/Purchase-Coding-Guide.html" target="_blank" class="resources-button">
+            <i class="fa-solid fa-list-check"></i>
+            WIP - Coding Guide
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+    function updateDateTime() {
+      const now = new Date();
+
+      const dateOptions = {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      };
+
+      const timeOptions = {
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+      };
+
+      document.getElementById("current-date").textContent =
+        `${now.toLocaleDateString(undefined, dateOptions)} • ${now.toLocaleTimeString(undefined, timeOptions)}`;
+    }
+
+    updateDateTime();
+    setInterval(updateDateTime, 1000);
+  </script>
+
+</body>
+</html>
