@@ -2,9 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Scrum Hub</title>
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
 
   <style>
     body {
@@ -29,14 +34,14 @@
       color: #0d3b66;
       letter-spacing: 2px;
       text-transform: uppercase;
-      text-shadow: 2px 2px 6px rgba(0,0,0,0.12);
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.12);
     }
 
     .intro img {
       width: 150px;
       height: 150px;
       border-radius: 50%;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
     }
 
     #current-date {
@@ -45,7 +50,7 @@
       color: #7B2CBF;
       font-style: italic;
       letter-spacing: 0.5px;
-      background: rgba(123,44,191,0.08);
+      background: rgba(123, 44, 191, 0.08);
       padding: 10px 24px;
       border-radius: 12px;
       white-space: nowrap;
@@ -61,10 +66,10 @@
     }
 
     .section {
-      background: #fff;
+      background: #ffffff;
       padding: 20px;
       border-radius: 16px;
-      box-shadow: 0 5px 16px rgba(0,0,0,0.10);
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.10);
     }
 
     .section-title {
@@ -77,12 +82,12 @@
       border-bottom: 2px solid #d9e2ec;
     }
 
-    .daily-title {
-      color: #5b3cc4;
+    .accounting-title {
+      color: #0d3b66;
     }
 
-    .resources-title {
-      color: #0d3b66;
+    .expense-title {
+      color: #5b3cc4;
     }
 
     .menu {
@@ -97,18 +102,18 @@
       justify-content: center;
       gap: 12px;
       padding: 14px 22px;
-      color: white;
+      color: #ffffff;
       text-decoration: none;
       font-size: 17px;
       font-weight: 600;
       border-radius: 10px;
       transition: all 0.3s ease;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     }
 
     .menu a:hover {
       transform: translateY(-3px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.20);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.20);
     }
 
     .menu i {
@@ -116,20 +121,20 @@
       font-size: 18px;
     }
 
-    .daily-button {
-      background-color: #5b3cc4;
-    }
-
-    .daily-button:hover {
-      background-color: #43279e;
-    }
-
-    .resources-button {
+    .accounting-button {
       background-color: #0d3b66;
     }
 
-    .resources-button:hover {
+    .accounting-button:hover {
       background-color: #145da0;
+    }
+
+    .expense-button {
+      background-color: #5b3cc4;
+    }
+
+    .expense-button:hover {
+      background-color: #43279e;
     }
 
     @media (max-width: 800px) {
@@ -152,62 +157,106 @@
       Scrum Hub
     </div>
 
-    <img src="Brightwild_Workable_1200x1200.png" alt="Brightwild Logo">
+    <img
+      src="Brightwild_Workable_1200x1200.png"
+      alt="Brightwild Logo"
+    >
 
     <div id="current-date"></div>
 
     <div class="hub-grid">
 
+      <!-- ACCOUNTING TOOLS - LEFT SIDE -->
       <div class="section">
-        <div class="section-title daily-title">
-          <i class="fa-solid fa-screwdriver-wrench"></i>
-          Daily Tools
+
+        <div class="section-title accounting-title">
+          <i class="fa-solid fa-calculator"></i>
+          Accounting Tools
         </div>
 
         <div class="menu">
 
-          <a href="https://brightwilders.github.io/Wex/Wex.html" target="_blank" class="daily-button">
+          <a
+            href="https://brightwilders.github.io/Wex/Wex.html"
+            target="_blank"
+            class="accounting-button"
+          >
             <i class="fa-solid fa-gas-pump"></i>
             Wex
           </a>
 
-          <a href="https://brightwilders.github.io/DIALPAD/DialPad.html" target="_blank" class="daily-button">
+          <a
+            href="https://brightwilders.github.io/DIALPAD/DialPad.html"
+            target="_blank"
+            class="accounting-button"
+          >
             <i class="fa-solid fa-phone"></i>
             Dialpad
           </a>
 
-          <a href="https://brightwilders.github.io/BKW-Utility/" target="_blank" class="daily-button">
+          <a
+            href="https://brightwilders.github.io/BKW-Utility/"
+            target="_blank"
+            class="accounting-button"
+          >
             <i class="fa-solid fa-bolt"></i>
             BKW Utility
           </a>
 
-          <a href="https://brightwilders.github.io/Monthly-Utilities---CW/Monthly-Utilities-CW.html" target="_blank" class="daily-button">
+          <a
+            href="https://brightwilders.github.io/Monthly-Utilities---CW/Monthly-Utilities-CW.html"
+            target="_blank"
+            class="accounting-button"
+          >
             <i class="fa-solid fa-file-invoice"></i>
             Monthly Utilities
+          </a>
+
+          <a
+            href="https://brightwilders.github.io/Cendyn/"
+            target="_blank"
+            class="accounting-button"
+          >
+            <i class="fa-solid fa-euro-sign"></i>
+            Cendyn Currency Split
           </a>
 
         </div>
       </div>
 
+      <!-- EXPENSE TOOLS - RIGHT SIDE -->
       <div class="section">
-        <div class="section-title resources-title">
-          <i class="fa-solid fa-calculator"></i>
-          Accounting Resources
+
+        <div class="section-title expense-title">
+          <i class="fa-solid fa-receipt"></i>
+          Expense Tools
         </div>
 
         <div class="menu">
 
-          <a href="https://brightwilders.github.io/Expense-Coding-Tool/" target="_blank" class="resources-button">
+          <a
+            href="https://brightwilders.github.io/Expense-Coding-Tool/"
+            target="_blank"
+            class="expense-button"
+          >
             <i class="fa-solid fa-file-invoice-dollar"></i>
             Expense Coding Tool
           </a>
 
-          <a href="https://brightwilders.github.io/Simple-Purchase-Tool/Simple%20Purchase%20Tool.html" target="_blank" class="resources-button">
+          <a
+            href="https://brightwilders.github.io/Simple-Purchase-Tool/Simple%20Purchase%20Tool.html"
+            target="_blank"
+            class="expense-button"
+          >
             <i class="fa-solid fa-cart-shopping"></i>
             Simple Purchase Tool
           </a>
 
-          <a href="https://brightwilders.github.io/Purchase-Coding-Guide/Purchase-Coding-Guide.html" target="_blank" class="resources-button">
+          <a
+            href="https://brightwilders.github.io/Purchase-Coding-Guide/Purchase-Coding-Guide.html"
+            target="_blank"
+            class="expense-button"
+          >
             <i class="fa-solid fa-list-check"></i>
             WIP - Coding Guide
           </a>
