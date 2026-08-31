@@ -63,6 +63,8 @@
       justify-content: center;
       align-items: start;
       margin-top: 18px;
+      width: 100%;
+      max-width: 784px;
     }
 
     .section {
@@ -88,6 +90,10 @@
 
     .expense-title {
       color: #5b3cc4;
+    }
+
+    .sop-title {
+      color: #2f6f5e;
     }
 
     .menu {
@@ -137,9 +143,26 @@
       background-color: #43279e;
     }
 
+    .sop-section {
+      grid-column: 1 / -1;
+    }
+
+    .sop-button {
+      background-color: #2f6f5e;
+    }
+
+    .sop-button:hover {
+      background-color: #245749;
+    }
+
     @media (max-width: 800px) {
       .hub-grid {
         grid-template-columns: 1fr;
+        max-width: 380px;
+      }
+
+      .sop-section {
+        grid-column: auto;
       }
 
       #current-date {
@@ -166,7 +189,7 @@
 
     <div class="hub-grid">
 
-      <!-- ACCOUNTING TOOLS - LEFT SIDE -->
+      <!-- ACCOUNTING TOOLS -->
       <div class="section">
 
         <div class="section-title accounting-title">
@@ -224,7 +247,7 @@
         </div>
       </div>
 
-      <!-- EXPENSE TOOLS - RIGHT SIDE -->
+      <!-- EXPENSE TOOLS -->
       <div class="section">
 
         <div class="section-title expense-title">
@@ -259,6 +282,27 @@
           >
             <i class="fa-solid fa-list-check"></i>
             WIP - Coding Guide
+          </a>
+
+        </div>
+      </div>
+
+      <!-- ACCOUNTING SOP LIBRARY -->
+      <div class="section sop-section">
+
+        <div class="section-title sop-title">
+          <i class="fa-solid fa-book-open"></i>
+          Accounting SOPs
+        </div>
+
+        <div class="menu">
+
+          <a
+            href="sops/index.html"
+            class="sop-button"
+          >
+            <i class="fa-solid fa-book"></i>
+            Open Accounting SOP Library
           </a>
 
         </div>
