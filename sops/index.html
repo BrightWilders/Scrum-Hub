@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Accounting SOP Library</title>
+
+  <style>
+
+    :root {
+      --navy: #0d3b66;
+      --purple: #5b3cc4;
+      --green: #2f6f5e;
+      --green-dark: #245749;
+      --background-light: #f4f7fa;
+      --background-dark: #e9eef5;
+      --text: #243342;
+      --muted: #64748b;
+      --border: #d9e2ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(
+        135deg,
+        var(--background-light),
+        var(--background-dark)
+      );
+      color: var(--text);
+      margin: 0;
+      padding: 32px 20px 56px;
+    }
+
+    .page {
+      max-width: 1050px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 1px;
+    }
+
+    .back-link {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.09);
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      margin: 8px 0;
+      color: var(--navy);
+      font-size: 32px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      line-height: 1.55;
+      font-size: 16px;
+    }
+
+    .status {
+      display: inline-block;
+      background: rgba(47, 111, 94, 0.12);
+      color: var(--green);
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .role-note {
+      background: rgba(91, 60, 196, 0.08);
+      border-left: 4px solid var(--purple);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-top: 18px;
+      color: var(--text);
+    }
+
+    .section-heading {
+      margin: 30px 0 14px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 21px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin: 6px 0 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .card-link {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      background: #ffffff;
+      color: var(--navy);
+      padding: 22px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 17px;
+      transition: all 0.2s ease;
+      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.09);
+      border-left: 5px solid var(--green);
+    }
+
+    .card-link:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+      background: #f8fafc;
+    }
+
+    .icon {
+      font-size: 27px;
+      width: 38px;
+      text-align: center;
+    }
+
+    .card-text {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .card-title {
+      font-weight: 800;
+    }
+
+    .card-description {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .coming-soon {
+      opacity: 0.75;
+    }
+
+    @media (max-width: 760px) {
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .brand {
+        font-size: 25px;
+      }
+
+      .hero h1 {
+        font-size: 27px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+<body>
+
+  <div class="page">
+
+
+    <!-- HEADER -->
+
+    <div class="topbar">
+
+      <div class="brand">
+        Accounting SOP Library
+      </div>
+
+      <a
+        class="back-link"
+        href="../index.html"
+      >
+        ← Back to Scrum Hub
+      </a>
+
+    </div>
+
+
+    <!-- INTRO -->
+
+    <div class="hero">
+
+      <span class="status">
+        TRAINING & PROCESS LIBRARY
+      </span>
+
+      <h1>
+        What do you work on?
+      </h1>
+
+      <p>
+        Select the area that best matches your responsibilities
+        to access the related procedures, training guides,
+        reference materials, and tools.
+      </p>
+
+      <div class="role-note">
+        <strong>Built for different responsibilities.</strong>
+        As the library grows, the same procedure can be available
+        to multiple users or roles without maintaining duplicate SOPs.
+      </div>
+
+    </div>
+
+
+    <!-- PROCESS AREAS -->
+
+    <div class="section-heading">
+
+      <h2>
+        Accounting Process Areas
+      </h2>
+
+      <p>
+        Choose where you want to go.
+      </p>
+
+    </div>
+
+
+    <div class="grid">
+
+
+      <!-- AP -->
+
+      <a
+        class="card-link"
+        href="ap/index.html"
+      >
+
+        <div class="icon">
+          💵
+        </div>
+
+        <div class="card-text">
+
+          <div class="card-title">
+            AP / Bill Processing
+          </div>
+
+          <div class="card-description">
+            Vendor bills, HSK, utilities, credits and vendor onboarding
+          </div>
+
+        </div>
+
+      </a>
+
+
+      <!-- OTA -->
+
+      <a
+        class="card-link"
+        href="ota/index.html"
+      >
+
+        <div class="icon">
+          🏨
+        </div>
+
+        <div class="card-text">
+
+          <div class="card-title">
+            OTA / Revenue Reconciliation
+          </div>
+
+          <div class="card-description">
+            Booking.com, Expedia and OTA reconciliation procedures
+          </div>
+
+        </div>
+
+      </a>
+
+
+      <!-- MONTH END -->
+
+      <a
+        class="card-link"
+        href="month-end/index.html"
+      >
+
+        <div class="icon">
+          📅
+        </div>
+
+        <div class="card-text">
+
+          <div class="card-title">
+            Month-End Close
+          </div>
+
+          <div class="card-description">
+            Accruals, journal entries and recurring close procedures
+          </div>
+
+        </div>
+
+      </a>
+
+
+      <!-- BALANCE SHEET -->
+
+      <a
+        class="card-link"
+        href="balance-sheet/index.html"
+      >
+
+        <div class="icon">
+          ⚖️
+        </div>
+
+        <div class="card-text">
+
+          <div class="card-title">
+            Balance Sheet Reconciliations
+          </div>
+
+          <div class="card-description">
+            Inventory, Other Receivable and other account reconciliations
+          </div>
+
+        </div>
+
+      </a>
+
+
+      <!-- EXPENSE MANAGEMENT -->
+
+      <a
+        class="card-link"
+        href="expense-management/index.html"
+      >
+
+        <div class="icon">
+          🧾
+        </div>
+
+        <div class="card-text">
+
+          <div class="card-title">
+            Expense Management
+          </div>
+
+          <div class="card-description">
+            Ramp, cards, receipts and expense coding procedures
+          </div>
+
+        </div>
+
+      </a>
+
+
+      <!-- REVIEW -->
+
+      <a
+        class="card-link"
+        href="review-management/index.html"
+      >
+
+        <div class="icon">
+          ✅
+        </div>
+
+        <div class="card-text">
+
+          <div class="card-title">
+            Review / Management
+          </div>
+
+          <div class="card-description">
+            Review controls, approvals and exception procedures
+          </div>
+
+        </div>
+
+      </a>
+
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
